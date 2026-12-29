@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+env-backup*
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+evals/recordings/
+.DS_Store
+.idea/
+.vscode/

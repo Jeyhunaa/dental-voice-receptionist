@@ -1,0 +1,46 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: receptionist
+          POSTGRES_PASSWORD: receptionist
+          POSTGRES_DB: receptionist_test
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U receptionist" --health-interval 3s --health-retries 20
+    env:
+      TEST_DATABASE_URL: postgresql://receptionist:receptionist@localhost:5432/receptionist_test
+      DATABASE_URL: postgresql://receptionist:receptionist@localhost:5432/receptionist_test
+      LLM_PROVIDER: offline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install uv
+      - name: The app starts with only its runtime packages, as in Docker
+        run: |
+          uv sync --frozen --extra voice
+          uv run --no-sync receptionist setup
+          uv run --no-sync python -c "import receptionist.api.main, receptionist.voice.worker"
+      - run: uv sync --frozen --extra dev --extra voice
+      - run: uv run --no-sync ruff check .
+      - run: uv run --no-sync ruff format --check .
+      - run: uv run --no-sync mypy
+      - run: uv run --no-sync pytest -q
+      - name: Offline scenario and safety evaluation
+        run: |
+          uv run --no-sync receptionist setup
+          uv run --no-sync python -m evals.safety_eval
+          uv run --no-sync python -m evals.scenario_eval

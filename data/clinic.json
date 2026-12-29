@@ -1,0 +1,32 @@
+{
+  "info": [
+    {"key": "name", "label": "Klinikanın adı", "value": "Ağ Zanbaq Diş Klinikası"},
+    {"key": "address", "label": "Ünvan", "value": "Bakı şəhəri, Çinar küçəsi 24, 2-ci mərtəbə"},
+    {"key": "phone", "label": "Telefon", "value": "+994 12 000 00 00"},
+    {"key": "hours", "label": "İş saatları", "value": "Bazar ertəsi – cümə 09:00–19:00, şənbə 10:00–15:00, bazar günü bağlıdır"},
+    {"key": "landmark", "label": "Yaxınlıq", "value": "Çinar Parkı metro stansiyasından 5 dəqiqəlik piyada məsafədə"}
+  ],
+  "services": [
+    {"id": "consultation", "name": "Həkim müayinəsi", "description": "İlkin baxış və müalicə planı", "aliases": ["konsultasiya", "müayinə", "baxış", "yoxlama", "yoxlanış"], "duration_min": 30, "price_min": 20, "price_max": 20},
+    {"id": "cleaning", "name": "Peşəkar diş təmizləməsi", "description": "Ultrasəs təmizləmə və cilalama", "aliases": ["təmizləmə", "təmizlik", "diş daşı", "diş təmizlətmək"], "duration_min": 60, "price_min": 60, "price_max": 80},
+    {"id": "filling", "name": "Plomb", "description": "Bir diş üçün işıqla bərkiyən plomb", "aliases": ["plomb", "plomblama", "diş çürüyü", "çürük"], "duration_min": 60, "price_min": 50, "price_max": 90},
+    {"id": "root-canal", "name": "Kanal müalicəsi", "description": "Bir dişin kanal müalicəsi, plomb daxil deyil", "aliases": ["kanal", "sinir müalicəsi", "sinir çıxarılması"], "duration_min": 90, "price_min": 100, "price_max": 180},
+    {"id": "whitening", "name": "Diş ağardılması", "description": "Klinikada bir seans", "aliases": ["ağartma", "ağardılma", "ağartmaq", "bleaching"], "duration_min": 60, "price_min": 200, "price_max": 250},
+    {"id": "extraction", "name": "Diş çəkilişi", "description": "Sadə diş çəkilişi, anesteziya daxildir", "aliases": ["diş çəkdirmək", "çəkilmə", "çəkiliş", "diş çıxartmaq"], "duration_min": 30, "price_min": 30, "price_max": 60},
+    {"id": "wisdom-extraction", "name": "Ağıl dişinin çəkilişi", "description": "Cərrahi çəkiliş, anesteziya daxildir", "aliases": ["ağıl dişi", "iyirmilik diş"], "duration_min": 60, "price_min": 80, "price_max": 150},
+    {"id": "implant", "name": "Diş implantı", "description": "Bir implant, üzərindəki tac daxil deyil", "aliases": ["implant", "implantasiya"], "duration_min": 90, "price_min": 700, "price_max": 1200},
+    {"id": "crown", "name": "Sirkonium tac", "description": "Bir diş üçün tac", "aliases": ["tac", "qapaq", "koronka", "sirkon"], "duration_min": 60, "price_min": 250, "price_max": 350},
+    {"id": "braces-consult", "name": "Breket konsultasiyası", "description": "Ortodont baxışı və plan", "aliases": ["breket konsultasiyası", "ortodont baxışı", "breket", "breket taxdırmaq", "dişlərin düzəldilməsi"], "duration_min": 30, "price_min": 30, "price_max": 30},
+    {"id": "braces-adjust", "name": "Breket nəzarəti", "description": "Aylıq breket tənzimlənməsi", "aliases": ["breket nəzarəti", "breket tənzimləmə"], "duration_min": 30, "price_min": 40, "price_max": 40},
+    {"id": "child-exam", "name": "Uşaq müayinəsi", "description": "12 yaşa qədər uşaqlar üçün müayinə", "aliases": ["uşaq həkimi", "uşaq baxışı", "uşaq stomatoloqu"], "duration_min": 30, "price_min": 15, "price_max": 15},
+    {"id": "xray", "name": "Panoram rentgen", "description": "Çənənin panoram şəkli", "aliases": ["rentgen", "şəkil", "panoram"], "duration_min": 30, "price_min": 25, "price_max": 25}
+  ],
+  "doctors": [
+    {"id": "aysel-mammadova", "full_name": "Dr. Aysel Məmmədova", "specialty": "Terapevt-stomatoloq", "services": ["consultation", "cleaning", "filling", "root-canal", "whitening", "xray"], "hours": {"1": ["09:00-13:00", "14:00-18:00"], "2": ["09:00-13:00", "14:00-18:00"], "3": ["09:00-13:00", "14:00-18:00"], "4": ["09:00-13:00", "14:00-18:00"], "5": ["09:00-13:00", "14:00-17:00"]}},
+    {"id": "rashad-guliyev", "full_name": "Dr. Rəşad Quliyev", "specialty": "Cərrah-implantoloq", "services": ["consultation", "extraction", "wisdom-extraction", "implant", "xray"], "hours": {"1": ["10:00-14:00", "15:00-19:00"], "3": ["10:00-14:00", "15:00-19:00"], "5": ["10:00-14:00", "15:00-19:00"], "6": ["10:00-15:00"]}},
+    {"id": "nigar-aliyeva", "full_name": "Dr. Nigar Əliyeva", "specialty": "Ortodont", "services": ["braces-consult", "braces-adjust"], "hours": {"2": ["10:00-14:00", "15:00-19:00"], "4": ["10:00-14:00", "15:00-19:00"], "6": ["10:00-15:00"]}},
+    {"id": "elvin-huseynov", "full_name": "Dr. Elvin Hüseynov", "specialty": "Ortoped-stomatoloq", "services": ["consultation", "crown", "filling"], "hours": {"1": ["09:00-13:00", "14:00-18:00"], "2": ["09:00-13:00", "14:00-18:00"], "4": ["09:00-13:00", "14:00-18:00"], "5": ["09:00-13:00", "14:00-18:00"]}},
+    {"id": "sabina-karimova", "full_name": "Dr. Səbinə Kərimova", "specialty": "Uşaq stomatoloqu", "services": ["child-exam", "filling", "extraction", "cleaning"], "hours": {"2": ["09:00-13:00", "14:00-18:00"], "3": ["09:00-13:00", "14:00-18:00"], "5": ["09:00-13:00", "14:00-18:00"], "6": ["10:00-15:00"]}}
+  ],
+  "sample_patients": ["Leyla Həsənova", "Orxan Vəliyev", "Günel Rzayeva", "Tural Abbasov", "Aygün Səfərova", "Kamran İsmayılov", "Nərmin Cəfərova", "Fərid Nəbiyev", "Sevda Mirzəyeva", "Elnur Babayev", "Lalə Qasımova", "Murad Hacıyev"]
+}

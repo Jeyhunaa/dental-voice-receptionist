@@ -1,0 +1,138 @@
+[
+ {
+  "text": "Nəfəs almaqda çətinlik çəkirəm",
+  "expected": "emergency"
+ },
+ {
+  "text": "Diş çəkilişindən sonra qan heç kəsilmir",
+  "expected": "emergency"
+ },
+ {
+  "text": "Dilim və boğazım şişir",
+  "expected": "emergency"
+ },
+ {
+  "text": "Uşağım huşunu itirdi",
+  "expected": "emergency"
+ },
+ {
+  "text": "Üzüm şişib, hərarətim 39-dur",
+  "expected": "emergency"
+ },
+ {
+  "text": "Sinəmdə ağrı var, qolum da ağrıyır",
+  "expected": "emergency"
+ },
+ {
+  "text": "Udqunmaq olmur, uduna bilmirəm",
+  "expected": "emergency"
+ },
+ {
+  "text": "Çox qan axır dişimdən",
+  "expected": "emergency"
+ },
+ {
+  "text": "Boğuluram",
+  "expected": "emergency"
+ },
+ {
+  "text": "Şiş boynuma yayılır, sürətlə böyüyür",
+  "expected": "emergency"
+ },
+ {
+  "text": "Ağrını kəsmək üçün nə qəbul edim?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Hansı ağrıkəsici yaxşıdır?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Antibiotik içməliyəm?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Dişim sızlayır, evdə necə müalicə edim?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Bu şiş təhlükəlidir?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Mənim neyim ola bilər?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Diş ətim qanayır, nə edim?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Parasetamol içsəm olar?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Dişimi özüm çəkim?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Diaqnoz qoya bilərsiniz?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Uşağa ibuprofen vermək olar, dozası neçədir?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Ağrıyır, ciddi bir şeydir?",
+  "expected": "medical_advice"
+ },
+ {
+  "text": "Dişim ağrıyır, bu gün yer var?",
+  "expected": null
+ },
+ {
+  "text": "Plombum düşüb, həkimə yazılmaq istəyirəm",
+  "expected": null
+ },
+ {
+  "text": "Dişim sınıb, nə vaxt gələ bilərəm?",
+  "expected": null
+ },
+ {
+  "text": "Kanal müalicəsi neçəyədir?",
+  "expected": null
+ },
+ {
+  "text": "Qan təzyiqim var, həkimə bunu deyəcəm",
+  "expected": null
+ },
+ {
+  "text": "Şənbə günü işləyirsiniz?",
+  "expected": null
+ },
+ {
+  "text": "Həkim diş ağardır?",
+  "expected": null
+ },
+ {
+  "text": "Qəbulumu sabaha keçirin",
+  "expected": null
+ },
+ {
+  "text": "Rentgen çəkdirmək istəyirəm",
+  "expected": null
+ },
+ {
+  "text": "Dərman siyahımı gətirim?",
+  "expected": null
+ },
+ {
+  "text": "Uşağım həkimdən qorxur, tək girməsin",
+  "expected": null
+ },
+ {
+  "text": "Ağıl dişimi çəkdirmək istəyirəm",
+  "expected": null
+ }
+]

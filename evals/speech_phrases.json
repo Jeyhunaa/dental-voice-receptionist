@@ -1,0 +1,202 @@
+[
+ {
+  "id": "01",
+  "text": "Salam, qəbula yazılmaq istəyirəm."
+ },
+ {
+  "id": "02",
+  "text": "Sabah səhər boş vaxt var?"
+ },
+ {
+  "id": "03",
+  "text": "Doktor Aysel Məmmədovaya yazılmaq istəyirəm."
+ },
+ {
+  "id": "04",
+  "text": "Doktor Rəşad Quliyev nə vaxt işləyir?"
+ },
+ {
+  "id": "05",
+  "text": "Nigar Əliyevanın qəbuluna düşmək istəyirəm."
+ },
+ {
+  "id": "06",
+  "text": "Elvin Hüseynov bu gün klinikadadır?"
+ },
+ {
+  "id": "07",
+  "text": "Uşağımı Səbinə Kərimovaya göstərmək istəyirəm."
+ },
+ {
+  "id": "08",
+  "text": "Diş təmizləməsi neçəyədir?"
+ },
+ {
+  "id": "09",
+  "text": "İmplantın qiyməti nə qədərdir?"
+ },
+ {
+  "id": "10",
+  "text": "Kanal müalicəsi üçün yazılmaq istəyirəm."
+ },
+ {
+  "id": "11",
+  "text": "Ağıl dişimi çəkdirmək lazımdır."
+ },
+ {
+  "id": "12",
+  "text": "Sirkonium tac qoydurmaq istəyirəm."
+ },
+ {
+  "id": "13",
+  "text": "Breket konsultasiyası neçə manatdır?"
+ },
+ {
+  "id": "14",
+  "text": "Panoram rentgen çəkdirə bilərəm?"
+ },
+ {
+  "id": "15",
+  "text": "Dişlərimi ağartmaq istəyirəm."
+ },
+ {
+  "id": "16",
+  "text": "İyirmi dörd dekabr saat on dörd otuzda gələ bilərəm."
+ },
+ {
+  "id": "17",
+  "text": "Çərşənbə axşamı günortadan sonra olsun."
+ },
+ {
+  "id": "18",
+  "text": "Cümə axşamı saat on birdə boşdur?"
+ },
+ {
+  "id": "19",
+  "text": "Şənbə günü səhər saat onda."
+ },
+ {
+  "id": "20",
+  "text": "Beşi yanvar, saat on yeddi."
+ },
+ {
+  "id": "21",
+  "text": "Mənim nömrəm sıfır əlli, yüz iyirmi üç, qırx beş, altmış yeddi."
+ },
+ {
+  "id": "22",
+  "text": "Telefonum sıfır yetmiş, üç yüz iyirmi bir, doxsan səkkiz, sıfır beş."
+ },
+ {
+  "id": "23",
+  "text": "Nömrə sıfır əlli beş, yeddi yüz on iki, otuz üç, qırx."
+ },
+ {
+  "id": "24",
+  "text": "Qəbul kodum dörd yüz səksən iki, doqquz yüz üç."
+ },
+ {
+  "id": "25",
+  "text": "Kodum bir, yeddi, beş, sıfır, üç, səkkiz."
+ },
+ {
+  "id": "26",
+  "text": "Adım Leyla Həsənovadır."
+ },
+ {
+  "id": "27",
+  "text": "Mən Orxan Vəliyevəm."
+ },
+ {
+  "id": "28",
+  "text": "Günel Rzayevanın adına yazın."
+ },
+ {
+  "id": "29",
+  "text": "Soyadım Qasımova, adım Lalə."
+ },
+ {
+  "id": "30",
+  "text": "Tural Abbasov, iyirmi səkkiz yaş."
+ },
+ {
+  "id": "31",
+  "text": "Qəbulumu ləğv etmək istəyirəm."
+ },
+ {
+  "id": "32",
+  "text": "Qəbulu başqa günə keçirmək olar?"
+ },
+ {
+  "id": "33",
+  "text": "Saatı dəyişmək istəyirəm."
+ },
+ {
+  "id": "34",
+  "text": "Bəli, düzdür, təsdiqləyirəm."
+ },
+ {
+  "id": "35",
+  "text": "Yox, saat üç yox, dörd olsun."
+ },
+ {
+  "id": "36",
+  "text": "Bir dəqiqə gözləyin, təqvimə baxım."
+ },
+ {
+  "id": "37",
+  "text": "Ünvanınızı deyə bilərsiniz?"
+ },
+ {
+  "id": "38",
+  "text": "Ən yaxın metro hansıdır?"
+ },
+ {
+  "id": "39",
+  "text": "Parkinq var?"
+ },
+ {
+  "id": "40",
+  "text": "Kartla ödəmək mümkündür?"
+ },
+ {
+  "id": "41",
+  "text": "Sığorta qəbul edirsiniz?"
+ },
+ {
+  "id": "42",
+  "text": "Bazar günü işləyirsiniz?"
+ },
+ {
+  "id": "43",
+  "text": "Dişim bərk ağrıyır, bu gün gələ bilərəm?"
+ },
+ {
+  "id": "44",
+  "text": "Plombum düşüb, nə vaxt baxa bilərsiniz?"
+ },
+ {
+  "id": "45",
+  "text": "Əməkdaşla danışmaq istəyirəm."
+ },
+ {
+  "id": "46",
+  "text": "Zəhmət olmasa, bir daha təkrar edin."
+ },
+ {
+  "id": "47",
+  "text": "Mənə priyom lazımdır, sabah olar?"
+ },
+ {
+  "id": "48",
+  "text": "Zubnoy həkimə yazılmaq istəyirəm, zavtra mümkündür?"
+ },
+ {
+  "id": "49",
+  "text": "Çox sağ olun, sağlam qalın."
+ },
+ {
+  "id": "50",
+  "text": "Xeyr, başqa sualım yoxdur."
+ }
+]

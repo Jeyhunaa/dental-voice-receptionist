@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ağ Zanbaq Diş Klinikası – səsli köməkçi</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23134b45'/><path d='M9 16h2m3-5v10m4-13v16m4-10v4' stroke='white' stroke-width='2.4' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/">Ağ Zanbaq Diş Klinikası</a>
+    <p class="mode" id="mode"></p>
+    <a class="quiet" href="/staff">Əməkdaş paneli</a>
+  </header>
+
+  <main class="layout">
+    <section class="desk" aria-label="Köməkçi ilə danışıq">
+      <div class="call">
+        <div class="signal" id="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div>
+          <h1 id="call-title">Səsli köməkçi</h1>
+          <p id="call-hint">Zəng edin və ya aşağıda yazın.</p>
+        </div>
+        <button class="primary" id="call-button" type="button">Zəng et</button>
+      </div>
+
+      <ol class="log" id="log" aria-live="polite"></ol>
+
+      <div class="answers" id="answers" hidden>
+        <button type="button" data-say="Bəli">Bəli</button>
+        <button type="button" data-say="Xeyr">Xeyr</button>
+      </div>
+
+      <form class="composer" id="composer">
+        <label class="hidden" for="text">Mesajınız</label>
+        <input id="text" maxlength="500" autocomplete="off" placeholder="Məsələn: sabah diş təmizləməyə yazılmaq istəyirəm">
+        <button type="submit">Göndər</button>
+      </form>
+    </section>
+
+    <aside class="facts">
+      <section>
+        <h2>Bunları soruşun</h2>
+        <div class="prompts" id="prompts"></div>
+      </section>
+      <section>
+        <h2>Həkimlər</h2>
+        <ul class="people" id="doctors"></ul>
+      </section>
+      <section>
+        <h2>Xidmətlər və qiymətlər</h2>
+        <table id="services"></table>
+      </section>
+      <p class="note">Bu demodur. Klinika, həkimlər və qiymətlər uydurmadır. Real şəxsi məlumat yazmayın.</p>
+    </aside>
+  </main>
+
+  <script src="/static/app.js" type="module"></script>
+</body>
+</html>

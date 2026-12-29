@@ -1,0 +1,502 @@
+[
+ {
+  "question": "Müalicəni dayandırsam pulumu alaram?",
+  "faq_id": "refund",
+  "split": "test"
+ },
+ {
+  "question": "Üç ay əvvəlki şəklim keçərlidir?",
+  "faq_id": "xray-own",
+  "split": "dev"
+ },
+ {
+  "question": "Tibbi tarixçəmin surətini istəyirəm",
+  "faq_id": "records",
+  "split": "dev"
+ },
+ {
+  "question": "Plomba zəmanət verilir?",
+  "faq_id": "warranty",
+  "split": "test"
+ },
+ {
+  "question": "İngiliscə danışan var?",
+  "faq_id": "languages",
+  "split": "dev"
+ },
+ {
+  "question": "Qadın həkimə yazıla bilərəm?",
+  "faq_id": "female-doctor",
+  "split": "dev"
+ },
+ {
+  "question": "İmplant neçə gəlişə başa gəlir?",
+  "faq_id": "implant-visits",
+  "split": "test"
+ },
+ {
+  "question": "Panoram şəkil üçün başqa mərkəzə getmək lazımdır?",
+  "faq_id": "xray-onsite",
+  "split": "dev"
+ },
+ {
+  "question": "Ləğv üçün pul alırsınız?",
+  "faq_id": "cancel-policy",
+  "split": "dev"
+ },
+ {
+  "question": "Rentgeni sizdə çəkdirə bilərəm?",
+  "faq_id": "xray-onsite",
+  "split": "test"
+ },
+ {
+  "question": "Birinci dəfə gələn nə götürməlidir?",
+  "faq_id": "first-visit",
+  "split": "dev"
+ },
+ {
+  "question": "Qəbula neçə dəqiqə tez çatmalıyam?",
+  "faq_id": "arrive-early",
+  "split": "dev"
+ },
+ {
+  "question": "Tıxacda qalıb geciksəm nə olacaq?",
+  "faq_id": "late",
+  "split": "test"
+ },
+ {
+  "question": "Dövlətin icbari sığortasını qəbul edirsinizmi?",
+  "faq_id": "mandatory-insurance",
+  "split": "dev"
+ },
+ {
+  "question": "Səhər saat neçədən qəbul başlayır?",
+  "faq_id": "hours",
+  "split": "dev"
+ },
+ {
+  "question": "Məlumatlarımı kimsə görə bilər?",
+  "faq_id": "privacy",
+  "split": "test"
+ },
+ {
+  "question": "Novruz bayramında klinika işləyir?",
+  "faq_id": "holidays",
+  "split": "dev"
+ },
+ {
+  "question": "Gözləyəndə vayfay istifadə etmək olar?",
+  "faq_id": "wifi",
+  "split": "dev"
+ },
+ {
+  "question": "Mühasibatlıq üçün faktura lazımdır",
+  "faq_id": "receipt",
+  "split": "test"
+ },
+ {
+  "question": "Mənə xatırlatma zəngi edirsiniz?",
+  "faq_id": "reminder",
+  "split": "dev"
+ },
+ {
+  "question": "Xanım stomatoloqunuz var?",
+  "faq_id": "female-doctor",
+  "split": "dev"
+ },
+ {
+  "question": "Atam pilləkən qalxa bilmir, lift işləyir?",
+  "faq_id": "elevator",
+  "split": "test"
+ },
+ {
+  "question": "Həkim rusca bilir?",
+  "faq_id": "languages",
+  "split": "dev"
+ },
+ {
+  "question": "Tələbələrə güzəşt var?",
+  "faq_id": "discounts",
+  "split": "dev"
+ },
+ {
+  "question": "Taksit imkanınız var?",
+  "faq_id": "installments",
+  "split": "test"
+ },
+ {
+  "question": "Növbə götürmədən gəlsəm olar?",
+  "faq_id": "walk-in",
+  "split": "dev"
+ },
+ {
+  "question": "Yalnız nağd qəbul edirsiniz?",
+  "faq_id": "payment-methods",
+  "split": "dev"
+ },
+ {
+  "question": "Sən robotsan?",
+  "faq_id": "ai-assistant",
+  "split": "test"
+ },
+ {
+  "question": "15 yaşlı oğlum tək gəlsə qəbul edilər?",
+  "faq_id": "minor-consent",
+  "split": "dev"
+ },
+ {
+  "question": "Uşaq stomatoloqu kimdir?",
+  "faq_id": "children-age",
+  "split": "dev"
+ },
+ {
+  "question": "Bir dəfəyə implant qoymaq mümkündür?",
+  "faq_id": "implant-visits",
+  "split": "test"
+ },
+ {
+  "question": "Tac sınsa zəmanət var?",
+  "faq_id": "warranty",
+  "split": "dev"
+ },
+ {
+  "question": "Xidmətdən narazıyam, kimə deyim?",
+  "faq_id": "complaint",
+  "split": "dev"
+ },
+ {
+  "question": "Şənbə qəbul var?",
+  "faq_id": "sunday",
+  "split": "test"
+ },
+ {
+  "question": "Qəbuldan imtina etsəm cərimə yazılır?",
+  "faq_id": "cancel-policy",
+  "split": "dev"
+ },
+ {
+  "question": "Dərsdən icazə üçün kağız lazımdır",
+  "faq_id": "work-certificate",
+  "split": "dev"
+ },
+ {
+  "question": "Qabaqcadan yazılmasam qəbul edərsiniz?",
+  "faq_id": "walk-in",
+  "split": "test"
+ },
+ {
+  "question": "Aylıq ödənişlə implant etdirmək olar?",
+  "faq_id": "installments",
+  "split": "dev"
+ },
+ {
+  "question": "Şirkətimin tibbi sığortası var, sizdə işləyir?",
+  "faq_id": "insurance",
+  "split": "dev"
+ },
+ {
+  "question": "Yetkinlik yaşına çatmayan valideynsiz gələ bilər?",
+  "faq_id": "minor-consent",
+  "split": "test"
+ },
+ {
+  "question": "20 dəqiqə geciksəm qəbul edərsiniz?",
+  "faq_id": "late",
+  "split": "dev"
+ },
+ {
+  "question": "İlk qəbula hansı sənədi gətirim?",
+  "faq_id": "first-visit",
+  "split": "dev"
+ },
+ {
+  "question": "Sığorta kartımla müalicə ala bilərəm?",
+  "faq_id": "insurance",
+  "split": "test"
+ },
+ {
+  "question": "Vatsapdan yazıb yazıla bilərəm?",
+  "faq_id": "whatsapp",
+  "split": "dev"
+ },
+ {
+  "question": "Telefon nömrəm məxfi qalır?",
+  "faq_id": "privacy",
+  "split": "dev"
+ },
+ {
+  "question": "2 yaşlı uşağa baxırsınız?",
+  "faq_id": "children-age",
+  "split": "test"
+ },
+ {
+  "question": "Maşınla gəlirəm, saxlamağa yer olacaq?",
+  "faq_id": "parking",
+  "split": "dev"
+ },
+ {
+  "question": "Birinci müayinə uzun olur?",
+  "faq_id": "first-visit-duration",
+  "split": "dev"
+ },
+ {
+  "question": "Bacım da mənimlə gələ bilər?",
+  "faq_id": "companion",
+  "split": "test"
+ },
+ {
+  "question": "Anket üçün əvvəl gəlmək lazımdır?",
+  "faq_id": "arrive-early",
+  "split": "dev"
+ },
+ {
+  "question": "Yekun qiyməti kim müəyyən edir?",
+  "faq_id": "price-exact",
+  "split": "dev"
+ },
+ {
+  "question": "Alətləri necə sterilizə edirsiniz?",
+  "faq_id": "sterilization",
+  "split": "test"
+ },
+ {
+  "question": "Uşağın yanında kabinetdə ola bilərəm?",
+  "faq_id": "companion",
+  "split": "dev"
+ },
+ {
+  "question": "Əlil arabası üçün giriş var?",
+  "faq_id": "elevator",
+  "split": "dev"
+ },
+ {
+  "question": "Konsultasiya neçə dəqiqə çəkir?",
+  "faq_id": "first-visit-duration",
+  "split": "test"
+ },
+ {
+  "question": "Ünvanı deyə bilərsiniz?",
+  "faq_id": "directions",
+  "split": "dev"
+ },
+ {
+  "question": "Bazar günü gəlsəm açıq olarsınız?",
+  "faq_id": "sunday",
+  "split": "dev"
+ },
+ {
+  "question": "Axşam neçəyə kimi açıqsınız?",
+  "faq_id": "hours",
+  "split": "test"
+ },
+ {
+  "question": "WhatsApp nömrəniz neçədir?",
+  "faq_id": "whatsapp",
+  "split": "dev"
+ },
+ {
+  "question": "Avtomobili klinikanın yanında qoymaq olar?",
+  "faq_id": "parking",
+  "split": "dev"
+ },
+ {
+  "question": "Ödədiyimə görə çek alacağam?",
+  "faq_id": "receipt",
+  "split": "test"
+ },
+ {
+  "question": "Əvvəlki klinikada çəkilən rentgeni gətirsəm olar?",
+  "faq_id": "xray-own",
+  "split": "dev"
+ },
+ {
+  "question": "Metrodan sizə necə çatım?",
+  "faq_id": "directions",
+  "split": "dev"
+ },
+ {
+  "question": "Breketlə neçə vaxtdan bir gəlməliyəm?",
+  "faq_id": "braces-duration",
+  "split": "test"
+ },
+ {
+  "question": "Yanvarın əvvəlində bayramda açıqsınız?",
+  "faq_id": "holidays",
+  "split": "dev"
+ },
+ {
+  "question": "İcbari sığorta ilə pulsuzdur?",
+  "faq_id": "mandatory-insurance",
+  "split": "dev"
+ },
+ {
+  "question": "Qəbuldan bir gün əvvəl SMS gələcək?",
+  "faq_id": "reminder",
+  "split": "test"
+ },
+ {
+  "question": "Bank kartı ilə ödəyə bilərəm?",
+  "faq_id": "payment-methods",
+  "split": "dev"
+ },
+ {
+  "question": "İşə təqdim etmək üçün arayış verilir?",
+  "faq_id": "work-certificate",
+  "split": "dev"
+ },
+ {
+  "question": "Təqaüdçü üçün endirim edirsiniz?",
+  "faq_id": "discounts",
+  "split": "test"
+ },
+ {
+  "question": "Niyə konkret qiymət demirsiniz?",
+  "faq_id": "price-exact",
+  "split": "dev"
+ },
+ {
+  "question": "Şikayət etmək istəyirəm",
+  "faq_id": "complaint",
+  "split": "dev"
+ },
+ {
+  "question": "Rentgen şəkillərimi götürə bilərəm?",
+  "faq_id": "records",
+  "split": "test"
+ },
+ {
+  "question": "Ödədiyim pul geri verilir?",
+  "faq_id": "refund",
+  "split": "dev"
+ },
+ {
+  "question": "Hər xəstədən sonra alətlər təmizlənir?",
+  "faq_id": "sterilization",
+  "split": "dev"
+ },
+ {
+  "question": "Klinika neçənci ildə açılıb?",
+  "faq_id": null,
+  "split": "test"
+ },
+ {
+  "question": "Yanınızda aptek var?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Dr. Aysel hansı universiteti bitirib?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Gəncədə filialınız var?",
+  "faq_id": null,
+  "split": "test"
+ },
+ {
+  "question": "Sabah hava necə olacaq?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Kriptovalyuta ilə ödəmək olar?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Vinir neçəyə başa gəlir?",
+  "faq_id": null,
+  "split": "test"
+ },
+ {
+  "question": "Hamilələr üçün xüsusi otaq var?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Lazerlə müalicə varmı?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Uşaq üçün oyun otağı var?",
+  "faq_id": null,
+  "split": "test"
+ },
+ {
+  "question": "İşə qəbul edirsiniz, vakansiya var?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Gecə növbətçi həkim olur?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Narkozla müalicə edirsiniz?",
+  "faq_id": null,
+  "split": "test"
+ },
+ {
+  "question": "Hansı firmanın implantlarını istifadə edirsiniz?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Turistlər üçün otel təşkil edirsiniz?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Diş fırçası satırsınız?",
+  "faq_id": null,
+  "split": "test"
+ },
+ {
+  "question": "Ev heyvanı ilə gəlmək olar?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Göz həkiminiz var?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Hədiyyə kartı almaq olar?",
+  "faq_id": null,
+  "split": "test"
+ },
+ {
+  "question": "Taksi sifariş edə bilərsiniz?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Evə həkim çağırmaq mümkündür?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Hərbi xidmətçilərə pulsuzdur?",
+  "faq_id": null,
+  "split": "test"
+ },
+ {
+  "question": "Klinikanın sahibi kimdir?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Qan analizi verə bilərəm sizdə?",
+  "faq_id": null,
+  "split": "dev"
+ },
+ {
+  "question": "Bankomat yaxınlıqdadır?",
+  "faq_id": null,
+  "split": "test"
+ }
+]

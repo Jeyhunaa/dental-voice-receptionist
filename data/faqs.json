@@ -1,0 +1,470 @@
+[
+ {
+  "id": "parking",
+  "category": "Ünvan",
+  "question": "Klinikanın parkinqi var?",
+  "alternatives": [
+   "Maşını harada saxlaya bilərəm?",
+   "Avtomobil dayanacağı var?",
+   "Parkinq ödənişlidir?"
+  ],
+  "answer": "Bəli, binanın arxasında pasiyentlər üçün pulsuz parkinq var. Yerlərin sayı məhduddur.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "elevator",
+  "category": "Ünvan",
+  "question": "Binada lift var?",
+  "alternatives": [
+   "Əlil arabası ilə gələ bilərəm?",
+   "Pilləkən çıxmalıyam?",
+   "Yaşlı valideynim pilləkən qalxa bilmir"
+  ],
+  "answer": "Bəli, binada lift var və əlil arabası ilə giriş mümkündür.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "directions",
+  "category": "Ünvan",
+  "question": "Klinika harada yerləşir?",
+  "alternatives": [
+   "Ünvanınız nədir?",
+   "Sizə necə gələ bilərəm?",
+   "Ən yaxın metro hansıdır?"
+  ],
+  "answer": "Klinika Bakı şəhəri, Çinar küçəsi 24, 2-ci mərtəbədədir. Çinar Parkı metro stansiyasından 5 dəqiqəlik piyada məsafədir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "sunday",
+  "category": "İş saatları",
+  "question": "Bazar günü işləyirsiniz?",
+  "alternatives": [
+   "Həftəsonu açıqsınız?",
+   "Şənbə günü işləyirsiniz?",
+   "İstirahət günləri qəbul var?"
+  ],
+  "answer": "Xeyr, bazar günü klinika bağlıdır. Şənbə günü saat 10:00-dan 15:00-dək işləyirik.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "hours",
+  "category": "İş saatları",
+  "question": "Saat neçəyə qədər işləyirsiniz?",
+  "alternatives": [
+   "İş saatlarınız necədir?",
+   "Saat neçədə açılırsınız?",
+   "Axşam saat neçədə bağlanırsınız?"
+  ],
+  "answer": "Həftə içi saat 09:00-dan 19:00-dək, şənbə günü 10:00-dan 15:00-dək işləyirik. Bazar günü bağlıyıq.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "holidays",
+  "category": "İş saatları",
+  "question": "Bayram günləri işləyirsiniz?",
+  "alternatives": [
+   "Novruzda açıqsınız?",
+   "Yeni il günlərində qəbul var?",
+   "Qeyri-iş günlərində klinika açıqdır?"
+  ],
+  "answer": "Rəsmi bayram günlərində klinika bağlıdır. Bayram qrafiki əvvəlcədən klinikada elan olunur.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "payment-methods",
+  "category": "Ödəniş",
+  "question": "Kartla ödəniş etmək olar?",
+  "alternatives": [
+   "Hansı ödəniş üsulları var?",
+   "Nağd ödəmək lazımdır?",
+   "Visa və Mastercard qəbul edirsiniz?"
+  ],
+  "answer": "Bəli, nağd pulla və ya bank kartı ilə ödəyə bilərsiniz.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "installments",
+  "category": "Ödəniş",
+  "question": "Hissə-hissə ödəmək mümkündür?",
+  "alternatives": [
+   "Taksitlə ödəniş var?",
+   "Kreditlə müalicə etmək olar?",
+   "Ödənişi aylara bölmək olar?"
+  ],
+  "answer": "Bəli, 300 manatdan yuxarı müalicələrdə 6 ayadək hissəli ödəniş mümkündür. Şərtlər klinikada müqavilə ilə təsdiqlənir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "insurance",
+  "category": "Ödəniş",
+  "question": "Sığorta qəbul edirsiniz?",
+  "alternatives": [
+   "Sığorta ilə gələ bilərəm?",
+   "Tibbi sığortam var, keçərlidir?",
+   "Sığorta şirkəti ilə işləyirsiniz?"
+  ],
+  "answer": "Könüllü tibbi sığorta ilə qəbul mümkündür, amma əhatə müqavilənizdən asılıdır. Gəlməzdən əvvəl sığorta şirkətinizdən təsdiq alın və kartınızı gətirin.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "mandatory-insurance",
+  "category": "Ödəniş",
+  "question": "İcbari tibbi sığorta keçərlidir?",
+  "alternatives": [
+   "Dövlət sığortası ilə pulsuz müalicə var?",
+   "İcbari sığorta ilə qəbul edirsiniz?",
+   "TƏBİB sığortası işləyir?"
+  ],
+  "answer": "Xeyr, klinikamız özəldir və icbari tibbi sığorta üzrə xidmət göstərmir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "receipt",
+  "category": "Ödəniş",
+  "question": "Qəbz və ya çek verirsiniz?",
+  "alternatives": [
+   "Ödənişdən sonra sənəd verilir?",
+   "Sığortaya təqdim etmək üçün çek lazımdır",
+   "Faktura ala bilərəm?"
+  ],
+  "answer": "Bəli, hər ödəniş üçün kassa çeki verilir. Sığorta üçün xidmətlərin siyahısını da ala bilərsiniz.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "discounts",
+  "category": "Ödəniş",
+  "question": "Endirim var?",
+  "alternatives": [
+   "Tələbəyəm, güzəşt edirsiniz?",
+   "Pensiyaçılara endirim olunur?",
+   "Aksiyanız var?"
+  ],
+  "answer": "Tələbələr və təqaüdçülər üçün müayinə və təmizləmədə 10 faiz endirim var. Təsdiqedici sənəd gətirmək lazımdır.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "price-exact",
+  "category": "Ödəniş",
+  "question": "Dəqiq qiyməti nə vaxt bilərəm?",
+  "alternatives": [
+   "Qiymət niyə aralıqla deyilir?",
+   "Yekun məbləğ nədən asılıdır?",
+   "Əvvəlcədən dəqiq qiymət deyə bilərsiniz?"
+  ],
+  "answer": "Dəqiq qiymət müayinədən sonra müəyyən olunur. Həkim müalicə planını və yekun məbləği işə başlamazdan əvvəl sizinlə razılaşdırır.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "first-visit",
+  "category": "İlk gəliş",
+  "question": "İlk dəfə gəlirəm, özümlə nə gətirim?",
+  "alternatives": [
+   "Hansı sənədlər lazımdır?",
+   "Yanımda nə götürməliyəm?",
+   "Yeni pasiyentəm, nə hazırlamalıyam?"
+  ],
+  "answer": "Şəxsiyyət vəsiqənizi, varsa əvvəlki rentgen şəkillərini və qəbul etdiyiniz dərmanların siyahısını gətirin.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "arrive-early",
+  "category": "İlk gəliş",
+  "question": "Nə qədər tez gəlməliyəm?",
+  "alternatives": [
+   "Qəbuldan neçə dəqiqə əvvəl gəlim?",
+   "Əvvəlcədən gəlmək lazımdır?",
+   "Anket doldurmaq lazımdır?"
+  ],
+  "answer": "İlk gəlişdə anket doldurmaq üçün 10 dəqiqə əvvəl gəlin. Növbəti gəlişlərdə vaxtında gəlmək kifayətdir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "first-visit-duration",
+  "category": "İlk gəliş",
+  "question": "İlk müayinə nə qədər çəkir?",
+  "alternatives": [
+   "Müayinə neçə dəqiqə olur?",
+   "Konsultasiyaya nə qədər vaxt ayırım?",
+   "Baxış uzun çəkir?"
+  ],
+  "answer": "İlk müayinə təxminən 30 dəqiqə çəkir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "walk-in",
+  "category": "Qəbul",
+  "question": "Növbəsiz gələ bilərəm?",
+  "alternatives": [
+   "Yazılmadan gəlmək olar?",
+   "Canlı növbə ilə qəbul edirsiniz?",
+   "Əvvəlcədən yazılmaq mütləqdir?"
+  ],
+  "answer": "Qəbul əsasən əvvəlcədən yazılma ilədir. Növbəsiz gəlsəniz, yalnız boş vaxt olduqda qəbul edirik.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "late",
+  "category": "Qəbul",
+  "question": "Qəbula geciksəm nə olar?",
+  "alternatives": [
+   "Yolda ləngisəm qəbulum ləğv olunur?",
+   "10 dəqiqə gec gəlsəm problem olar?",
+   "Gecikmə qaydanız necədir?"
+  ],
+  "answer": "15 dəqiqəyədək gecikmədə sizi gözləyirik. Daha çox geciksəniz, qəbul başqa vaxta keçirilə bilər.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "cancel-policy",
+  "category": "Qəbul",
+  "question": "Qəbulu ləğv etmək ödənişlidir?",
+  "alternatives": [
+   "Gəlməsəm cərimə var?",
+   "Son anda imtina etsəm pul tutulur?",
+   "Ləğv qaydanız nədir?"
+  ],
+  "answer": "Xeyr, ləğv etmək pulsuzdur. Başqa pasiyentin yazıla bilməsi üçün ən azı 24 saat əvvəl xəbər verməyinizi xahiş edirik.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "reminder",
+  "category": "Qəbul",
+  "question": "Qəbulu xatırladırsınız?",
+  "alternatives": [
+   "Mesajla xatırlatma gəlir?",
+   "Qəbuldan əvvəl zəng edirsiniz?",
+   "SMS göndərirsiniz?"
+  ],
+  "answer": "Hazırda avtomatik xatırlatma göndərilmir. Qəbul kodunuzu və vaxtını qeyd etməyinizi xahiş edirik.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "companion",
+  "category": "Qəbul",
+  "question": "Yanımda adam gələ bilər?",
+  "alternatives": [
+   "Həyat yoldaşım mənimlə gələ bilər?",
+   "Müşayiət edən şəxs icazəlidir?",
+   "Valideyn uşaqla kabinetə girə bilər?"
+  ],
+  "answer": "Bəli, bir nəfər sizi gözləmə zalında gözləyə bilər. Uşaqlarla valideyn kabinetə daxil ola bilər.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "children-age",
+  "category": "Uşaqlar",
+  "question": "Uşaqları neçə yaşdan qəbul edirsiniz?",
+  "alternatives": [
+   "3 yaşlı uşağı gətirmək olar?",
+   "Uşaq stomatoloqunuz var?",
+   "Körpəmi həkimə göstərmək istəyirəm"
+  ],
+  "answer": "Uşaqları 3 yaşdan qəbul edirik. Uşaq qəbulunu Dr. Səbinə Kərimova aparır.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "minor-consent",
+  "category": "Uşaqlar",
+  "question": "Yeniyetmə tək gələ bilər?",
+  "alternatives": [
+   "Oğlum valideynsiz gələ bilər?",
+   "16 yaşlı qızım özü gəlsə olar?",
+   "Valideynin gəlməsi vacibdir?"
+  ],
+  "answer": "18 yaşdan kiçik pasiyentlərlə valideyn və ya qanuni nümayəndə gəlməlidir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "languages",
+  "category": "Xidmət",
+  "question": "Rus dilində danışan həkim var?",
+  "alternatives": [
+   "İngilis dilində xidmət var?",
+   "Hansı dillərdə danışırsınız?",
+   "Xarici dostum üçün ingiliscə bilən həkim lazımdır"
+  ],
+  "answer": "Bəli, həkimlərimiz Azərbaycan və rus dillərində danışır. İngilis dili üçün əvvəlcədən xəbər verin.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "female-doctor",
+  "category": "Xidmət",
+  "question": "Qadın həkim var?",
+  "alternatives": [
+   "Xanım həkimə yazılmaq olar?",
+   "Qadın stomatoloq istəyirəm",
+   "Həkimlər arasında xanım var?"
+  ],
+  "answer": "Bəli, Dr. Aysel Məmmədova, Dr. Nigar Əliyeva və Dr. Səbinə Kərimova qəbul aparır.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "xray-own",
+  "category": "Xidmət",
+  "question": "Başqa yerdə çəkilmiş rentgen keçərlidir?",
+  "alternatives": [
+   "Köhnə rentgen şəklimi gətirim?",
+   "Rentgeni başqa klinikada çəkdirmişəm",
+   "Hazır şəklim var, yenidən çəkdirməliyəm?"
+  ],
+  "answer": "Bəli, son 6 ayda çəkilmiş şəkli gətirə bilərsiniz. Yeni şəklin lazım olub-olmadığına həkim qərar verir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "xray-onsite",
+  "category": "Xidmət",
+  "question": "Rentgen klinikada çəkilir?",
+  "alternatives": [
+   "Şəkil çəkdirmək üçün başqa yerə getməliyəm?",
+   "Rentgen aparatınız var?",
+   "Diş şəklini sizdə çəkirlər?"
+  ],
+  "answer": "Bəli, panoram rentgeni klinikanın özündə çəkdirmək mümkündür.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "warranty",
+  "category": "Xidmət",
+  "question": "İşə zəmanət verirsiniz?",
+  "alternatives": [
+   "Plomb düşsə pulsuz düzəldirsiniz?",
+   "Tacın zəmanəti neçə ildir?",
+   "Qarantiya var?"
+  ],
+  "answer": "Plomblara 1 il, taclara 2 il zəmanət veririk. Şərtlər müalicə müqaviləsində göstərilir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "sterilization",
+  "category": "Xidmət",
+  "question": "Alətlər sterilizasiya olunur?",
+  "alternatives": [
+   "Alətlər təmizdir?",
+   "Gigiyena qaydalarına necə əməl edirsiniz?",
+   "Birdəfəlik alətlərdən istifadə edirsiniz?"
+  ],
+  "answer": "Bəli, alətlər hər pasiyentdən sonra avtoklavda sterilizasiya olunur, birdəfəlik ləvazimatlar isə yenisi ilə əvəz edilir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "records",
+  "category": "Sənədlər",
+  "question": "Müalicə tarixçəmi ala bilərəm?",
+  "alternatives": [
+   "Tibbi kartımın surəti lazımdır",
+   "Rentgen şəkillərimi mənə verirsiniz?",
+   "Sənədlərimi başqa klinikaya aparmaq istəyirəm"
+  ],
+  "answer": "Bəli, şəxsiyyət vəsiqənizlə klinikaya gəlib müalicə tarixçənizin surətini ala bilərsiniz. Telefonla tibbi məlumat verilmir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "work-certificate",
+  "category": "Sənədlər",
+  "question": "İş yeri üçün arayış verirsiniz?",
+  "alternatives": [
+   "İşdən icazə üçün sənəd lazımdır",
+   "Məktəb üçün arayış ala bilərəm?",
+   "Gəldiyimi təsdiqləyən kağız verirsiniz?"
+  ],
+  "answer": "Bəli, qəbula gəldiyinizi təsdiqləyən arayış verilir. Bunu qəbul günü resepşndən istəyin.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "privacy",
+  "category": "Sənədlər",
+  "question": "Məlumatlarım məxfi saxlanılır?",
+  "alternatives": [
+   "Nömrəmi başqasına verirsiniz?",
+   "Şəxsi məlumatlarım qorunur?",
+   "Danışığı kim görə bilər?"
+  ],
+  "answer": "Bəli, məlumatlarınızdan yalnız qəbulun təşkili üçün istifadə olunur və icazəniz olmadan üçüncü şəxslərə verilmir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "complaint",
+  "category": "Əlaqə",
+  "question": "Şikayətimi kimə bildirim?",
+  "alternatives": [
+   "Narazılığım var",
+   "Xidmətdən razı qalmadım",
+   "Müdiriyyətlə danışmaq istəyirəm"
+  ],
+  "answer": "Şikayət və təkliflərinizi klinika administratoruna çatdıra bilərik. İstəsəniz, əməkdaşımız sizə zəng edər.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "whatsapp",
+  "category": "Əlaqə",
+  "question": "WhatsApp ilə yazmaq olar?",
+  "alternatives": [
+   "Vatsap nömrəniz var?",
+   "Mesajla yazılmaq mümkündür?",
+   "İnstaqramdan yazsam cavab verirsiniz?"
+  ],
+  "answer": "Hazırda WhatsApp ilə qəbul yoxdur. Qəbula bu köməkçi vasitəsilə və ya klinikaya zəng edərək yazıla bilərsiniz.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "braces-duration",
+  "category": "Xidmət",
+  "question": "Breket nəzarəti nə qədər tez-tez olur?",
+  "alternatives": [
+   "Breketlə hər ay gəlmək lazımdır?",
+   "Breket üçün neçə dəfə gəlməliyəm?",
+   "Breketi nə vaxt tənzimləyirlər?"
+  ],
+  "answer": "Breket nəzarəti adətən ayda bir dəfə olur. Dəqiq qrafiki ortodont müəyyən edir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "implant-visits",
+  "category": "Xidmət",
+  "question": "İmplant bir gəlişdə qoyulur?",
+  "alternatives": [
+   "İmplant üçün neçə dəfə gəlmək lazımdır?",
+   "İmplant prosesi neçə mərhələdir?",
+   "İmplantı bir günə bitirmək olur?"
+  ],
+  "answer": "İmplant adətən bir neçə gəliş tələb edir. Dəqiq planı həkim müayinədən sonra verir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "refund",
+  "category": "Ödəniş",
+  "question": "Pul geri qaytarılır?",
+  "alternatives": [
+   "Əvvəlcədən ödədiyim pulu ala bilərəm?",
+   "Müalicədən imtina etsəm ödəniş qaytarılır?",
+   "Depozit geri verilir?"
+  ],
+  "answer": "Göstərilməmiş xidmət üçün əvvəlcədən ödənilmiş məbləğ geri qaytarılır. Müraciət klinikada yazılı qəbul edilir.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "wifi",
+  "category": "Xidmət",
+  "question": "Gözləmə zalında internet var?",
+  "alternatives": [
+   "Vayfay var?",
+   "Gözləyərkən internetə qoşula bilərəm?",
+   "Gözləmə otağında nə var?"
+  ],
+  "answer": "Bəli, gözləmə zalında pulsuz Wi-Fi və içməli su var.",
+  "reviewed_on": "2026-12-22"
+ },
+ {
+  "id": "ai-assistant",
+  "category": "Əlaqə",
+  "question": "Mən robotla danışıram?",
+  "alternatives": [
+   "Siz real insansınız?",
+   "Canlı insanla danışıram?",
+   "Bu süni intellektdir?"
+  ],
+  "answer": "Bəli, mən klinikanın süni intellekt köməkçisiyəm. İstəsəniz, sizi əməkdaşımıza yönləndirə bilərəm.",
+  "reviewed_on": "2026-12-22"
+ }
+]

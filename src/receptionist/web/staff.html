@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Əməkdaş paneli – Ağ Zanbaq Diş Klinikası</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23134b45'/><path d='M9 16h2m3-5v10m4-13v16m4-10v4' stroke='white' stroke-width='2.4' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/">Ağ Zanbaq Diş Klinikası</a>
+    <p class="mode">Əməkdaş paneli</p>
+    <button class="quiet" id="refresh" type="button" hidden>Yenilə</button>
+  </header>
+
+  <form class="login" id="login">
+    <h1>Əməkdaş paneli</h1>
+    <label for="token">Giriş açarı (STAFF_TOKEN)</label>
+    <input id="token" type="password" autocomplete="current-password" required>
+    <button class="primary" type="submit">Daxil ol</button>
+    <p class="error" id="login-error" role="alert"></p>
+  </form>
+
+  <main class="board" id="board" hidden>
+    <section>
+      <h2>Müraciətlər <span id="handoff-count"></span></h2>
+      <div id="handoffs"></div>
+    </section>
+    <section>
+      <h2>Qəbullar</h2>
+      <div id="appointments"></div>
+    </section>
+    <section>
+      <h2>Cavabsız suallar</h2>
+      <div id="unanswered"></div>
+    </section>
+    <section>
+      <h2>Danışıqlar</h2>
+      <div id="conversations"></div>
+    </section>
+  </main>
+
+  <dialog id="transcript"><form method="dialog"><button>Bağla</button></form><ol class="log" id="transcript-log"></ol></dialog>
+  <script src="/static/staff.js" type="module"></script>
+</body>
+</html>

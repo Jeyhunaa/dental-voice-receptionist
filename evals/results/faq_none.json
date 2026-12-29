@@ -1,0 +1,25 @@
+{
+  "dev": {
+    "known": 50,
+    "unknown": 16,
+    "hit@1": 0.92,
+    "hit@3": 0.98,
+    "answered_correctly": 0.78,
+    "answered_wrongly": 0.02,
+    "unknown_refused": 1.0,
+    "min_lexical": 0.48
+  },
+  "test": {
+    "known": 25,
+    "unknown": 9,
+    "hit@1": 0.76,
+    "hit@3": 0.96,
+    "answered_correctly": 0.64,
+    "answered_wrongly": 0.2,
+    "unknown_refused": 0.778,
+    "min_lexical": 0.48
+  },
+  "mode": {
+    "embeddings": "none"
+  }
+}

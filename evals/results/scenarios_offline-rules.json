@@ -1,0 +1,8 @@
+{
+  "model": "offline-rules",
+  "passed": "15/15",
+  "first_sentence_ms": {
+    "p50": 4,
+    "p95": 10
+  }
+}
